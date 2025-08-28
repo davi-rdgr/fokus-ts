@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "outDir": "./dist/js",
+        "noEmitOnError": true,
+        "experimentalDecorators": true
+    },
+    "include": [
+        "./src/**/*"
+, "src/script-crud.ts"    ]
+}
+
+
+/* 
+target: especifica a versão do JavaScript que o TypeScript deve compilar.
+outDir: define o diretório de saída para os arquivos JavaScript compilados.
+noEmitOnError: impede a emissão de arquivos se houver erros de compilação.
+include: define quais arquivos ou diretórios devem ser incluídos na compilação.
+src: inclui todos os arquivos dentro do diretório src e seus subdiretórios.
+*/
+// npx tsc para compilar TS para JS
+// npx tsc --watch
